@@ -96,7 +96,7 @@ export default function Footer() {
                   transition: 'color 200ms ease',
                 }}
               >
-                WhatsApp: +92 300 463 1781
+                WhatsApp: +92 300 555 0835
               </a>
               <a
                 href={FOOTER.email}
