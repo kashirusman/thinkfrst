@@ -234,7 +234,7 @@ export default function AboutPage() {
               fontStyle: 'italic',
               fontSize: 'clamp(24px, 3vw, 40px)',
               fontWeight: 700,
-              color: '#22C55E',
+              color: '#A100FF',
               lineHeight: 1.2,
               letterSpacing: '-0.02em',
               marginBottom: 32,

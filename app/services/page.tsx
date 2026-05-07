@@ -22,7 +22,7 @@ export default function ServicesPage() {
       />
 
       {/* Service 01: Foresight */}
-      <section id="foresight" style={{ backgroundColor: '#F5F1E8', padding: '96px 24px' }}>
+      <section id="foresight" style={{ backgroundColor: '#FFFFFF', padding: '96px 24px' }}>
         <div style={{ maxWidth: 1280, margin: '0 auto' }}>
           <div style={{ position: 'relative', paddingTop: 96, marginBottom: 48 }}>
             <p
@@ -35,9 +35,9 @@ export default function ServicesPage() {
                 fontStyle: 'italic',
                 fontSize: 'clamp(96px, 13vw, 200px)',
                 fontWeight: 400,
-                color: '#C5E858',
+                color: '#A100FF',
                 lineHeight: 0.9,
-                opacity: 0.85,
+                opacity: 0.07,
                 zIndex: 0,
                 margin: 0,
                 userSelect: 'none',
@@ -53,7 +53,7 @@ export default function ServicesPage() {
                 fontFamily: 'Georgia, serif',
                 fontSize: 'clamp(28px, 3vw, 44px)',
                 fontWeight: 700,
-                color: '#1A1A1A',
+                color: '#000000',
                 lineHeight: 1.1,
               }}
             >
@@ -70,7 +70,7 @@ export default function ServicesPage() {
                 fontWeight: 600,
                 textTransform: 'uppercase',
                 letterSpacing: '0.15em',
-                color: '#8A8A8A',
+                color: '#AAAAAA',
                 marginBottom: 8,
               }}
             >
@@ -96,13 +96,13 @@ export default function ServicesPage() {
               }}
             >
               {[foresight.phase1.day1, foresight.phase1.day2].map((day) => (
-                <div key={day.label} style={{ border: '1px solid #D9D6CC', padding: 32 }}>
+                <div key={day.label} style={{ border: '1px solid #E4E4E4', padding: 32 }}>
                   <p
                     style={{
                       fontFamily: 'Inter, system-ui, sans-serif',
                       fontSize: 13,
                       fontWeight: 600,
-                      color: '#1A1A1A',
+                      color: '#000000',
                       marginBottom: 16,
                     }}
                   >
@@ -111,7 +111,7 @@ export default function ServicesPage() {
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
                     {day.bullets.map((b, i) => (
                       <li key={i} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                        <span style={{ color: '#C5E858', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>
+                        <span style={{ color: '#A100FF', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>
                           +
                         </span>
                         <span
@@ -119,7 +119,7 @@ export default function ServicesPage() {
                             fontFamily: 'Inter, system-ui, sans-serif',
                             fontSize: 15,
                             lineHeight: 1.6,
-                            color: '#3A3A3A',
+                            color: '#5A5A5A',
                           }}
                         >
                           {b}
@@ -141,7 +141,7 @@ export default function ServicesPage() {
                 fontWeight: 600,
                 textTransform: 'uppercase',
                 letterSpacing: '0.15em',
-                color: '#8A8A8A',
+                color: '#AAAAAA',
                 marginBottom: 24,
               }}
             >
@@ -155,13 +155,13 @@ export default function ServicesPage() {
               }}
             >
               {foresight.phase2.blocks.map((block) => (
-                <div key={block.label} style={{ border: '1px solid #D9D6CC', padding: 32 }}>
+                <div key={block.label} style={{ border: '1px solid #E4E4E4', padding: 32 }}>
                   <p
                     style={{
                       fontFamily: 'Inter, system-ui, sans-serif',
                       fontSize: 13,
                       fontWeight: 600,
-                      color: '#1A1A1A',
+                      color: '#000000',
                       marginBottom: 16,
                     }}
                   >
@@ -170,8 +170,8 @@ export default function ServicesPage() {
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
                     {block.bullets.map((b, i) => (
                       <li key={i} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                        <span style={{ color: '#C5E858', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
-                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 14, lineHeight: 1.6, color: '#3A3A3A' }}>
+                        <span style={{ color: '#A100FF', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
+                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 14, lineHeight: 1.6, color: '#5A5A5A' }}>
                           {b}
                         </span>
                       </li>
@@ -187,7 +187,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Service 02: Training */}
-      <section id="training" style={{ backgroundColor: '#EDE7D6', padding: '96px 24px' }}>
+      <section id="training" style={{ backgroundColor: '#F2F2F2', padding: '96px 24px' }}>
         <div style={{ maxWidth: 1280, margin: '0 auto' }}>
           <div style={{ position: 'relative', paddingTop: 96, marginBottom: 48 }}>
             <p
@@ -200,9 +200,9 @@ export default function ServicesPage() {
                 fontStyle: 'italic',
                 fontSize: 'clamp(96px, 13vw, 200px)',
                 fontWeight: 400,
-                color: '#C5E858',
+                color: '#A100FF',
                 lineHeight: 0.9,
-                opacity: 0.85,
+                opacity: 0.07,
                 zIndex: 0,
                 margin: 0,
                 userSelect: 'none',
@@ -218,7 +218,7 @@ export default function ServicesPage() {
                 fontFamily: 'Georgia, serif',
                 fontSize: 'clamp(28px, 3vw, 44px)',
                 fontWeight: 700,
-                color: '#1A1A1A',
+                color: '#000000',
                 lineHeight: 1.1,
               }}
             >
@@ -235,13 +235,13 @@ export default function ServicesPage() {
                 fontWeight: 600,
                 textTransform: 'uppercase',
                 letterSpacing: '0.15em',
-                color: '#8A8A8A',
+                color: '#AAAAAA',
                 marginBottom: 24,
               }}
             >
               {training.workshop.title}
             </p>
-            <div style={{ border: '1px solid #D9D6CC', overflow: 'hidden' }}>
+            <div style={{ border: '1px solid #E4E4E4', overflow: 'hidden' }}>
               {training.workshop.sessions.map((s, i) => (
                 <div
                   key={i}
@@ -249,8 +249,8 @@ export default function ServicesPage() {
                     display: 'flex',
                     gap: 24,
                     padding: '16px 24px',
-                    borderBottom: i < training.workshop.sessions.length - 1 ? '1px solid #D9D6CC' : 'none',
-                    backgroundColor: i % 2 === 0 ? 'transparent' : 'rgba(245,241,232,0.5)',
+                    borderBottom: i < training.workshop.sessions.length - 1 ? '1px solid #E4E4E4' : 'none',
+                    backgroundColor: i % 2 === 0 ? 'transparent' : 'rgba(0,0,0,0.03)',
                   }}
                 >
                   <span
@@ -258,7 +258,7 @@ export default function ServicesPage() {
                       fontFamily: 'Inter, system-ui, sans-serif',
                       fontSize: 13,
                       fontWeight: 600,
-                      color: '#8A8A8A',
+                      color: '#AAAAAA',
                       width: 48,
                       flexShrink: 0,
                     }}
@@ -269,7 +269,7 @@ export default function ServicesPage() {
                     style={{
                       fontFamily: 'Inter, system-ui, sans-serif',
                       fontSize: 15,
-                      color: '#1A1A1A',
+                      color: '#000000',
                     }}
                   >
                     {s.label}
@@ -288,7 +288,7 @@ export default function ServicesPage() {
                 fontWeight: 600,
                 textTransform: 'uppercase',
                 letterSpacing: '0.15em',
-                color: '#8A8A8A',
+                color: '#AAAAAA',
                 marginBottom: 24,
               }}
             >
@@ -302,7 +302,7 @@ export default function ServicesPage() {
               }}
             >
               {training.programme.weeks.map((week) => (
-                <div key={week.week} style={{ border: '1px solid #D9D6CC', padding: 24 }}>
+                <div key={week.week} style={{ border: '1px solid #E4E4E4', padding: 24 }}>
                   <p
                     style={{
                       fontFamily: 'Inter, system-ui, sans-serif',
@@ -310,7 +310,7 @@ export default function ServicesPage() {
                       fontWeight: 600,
                       textTransform: 'uppercase',
                       letterSpacing: '0.12em',
-                      color: '#8A8A8A',
+                      color: '#AAAAAA',
                       marginBottom: 4,
                     }}
                   >
@@ -321,7 +321,7 @@ export default function ServicesPage() {
                       fontFamily: 'Georgia, serif',
                       fontSize: 16,
                       fontWeight: 700,
-                      color: '#1A1A1A',
+                      color: '#000000',
                       marginBottom: 16,
                     }}
                   >
@@ -330,8 +330,8 @@ export default function ServicesPage() {
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8 }}>
                     {week.bullets.map((b, i) => (
                       <li key={i} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
-                        <span style={{ color: '#C5E858', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
-                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 13, lineHeight: 1.6, color: '#3A3A3A' }}>
+                        <span style={{ color: '#A100FF', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
+                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 13, lineHeight: 1.6, color: '#5A5A5A' }}>
                           {b}
                         </span>
                       </li>
@@ -351,7 +351,7 @@ export default function ServicesPage() {
                 fontWeight: 600,
                 textTransform: 'uppercase',
                 letterSpacing: '0.15em',
-                color: '#8A8A8A',
+                color: '#AAAAAA',
                 marginBottom: 24,
               }}
             >
@@ -365,14 +365,14 @@ export default function ServicesPage() {
               }}
             >
               {training.cohorts.tracks.map((track) => (
-                <div key={track.label} style={{ border: '1px solid #D9D6CC', padding: 32 }}>
-                  <div style={{ width: 4, height: 4, borderRadius: '50%', backgroundColor: '#C5E858', marginBottom: 12 }} />
+                <div key={track.label} style={{ border: '1px solid #E4E4E4', padding: 32 }}>
+                  <div style={{ width: 4, height: 4, borderRadius: '50%', backgroundColor: '#A100FF', marginBottom: 12 }} />
                   <p
                     style={{
                       fontFamily: 'Georgia, serif',
                       fontSize: 18,
                       fontWeight: 700,
-                      color: '#1A1A1A',
+                      color: '#000000',
                       marginBottom: 16,
                     }}
                   >
@@ -381,8 +381,8 @@ export default function ServicesPage() {
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
                     {track.outcomes.map((o, i) => (
                       <li key={i} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                        <span style={{ color: '#C5E858', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
-                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 14, lineHeight: 1.6, color: '#3A3A3A' }}>
+                        <span style={{ color: '#A100FF', fontWeight: 700, flexShrink: 0, marginTop: 2 }}>+</span>
+                        <span style={{ fontFamily: 'Inter, system-ui, sans-serif', fontSize: 14, lineHeight: 1.6, color: '#5A5A5A' }}>
                           {o}
                         </span>
                       </li>
@@ -398,7 +398,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Service 03: Solutions */}
-      <section id="solutions" style={{ backgroundColor: '#F5F1E8', padding: '96px 24px' }}>
+      <section id="solutions" style={{ backgroundColor: '#FFFFFF', padding: '96px 24px' }}>
         <div style={{ maxWidth: 1280, margin: '0 auto' }}>
           <div style={{ position: 'relative', paddingTop: 96, marginBottom: 40 }}>
             <p
@@ -411,9 +411,9 @@ export default function ServicesPage() {
                 fontStyle: 'italic',
                 fontSize: 'clamp(96px, 13vw, 200px)',
                 fontWeight: 400,
-                color: '#C5E858',
+                color: '#A100FF',
                 lineHeight: 0.9,
-                opacity: 0.85,
+                opacity: 0.07,
                 zIndex: 0,
                 margin: 0,
                 userSelect: 'none',
@@ -429,7 +429,7 @@ export default function ServicesPage() {
                 fontFamily: 'Georgia, serif',
                 fontSize: 'clamp(28px, 3vw, 44px)',
                 fontWeight: 700,
-                color: '#1A1A1A',
+                color: '#000000',
                 lineHeight: 1.1,
               }}
             >
@@ -442,7 +442,7 @@ export default function ServicesPage() {
               fontFamily: 'Inter, system-ui, sans-serif',
               fontSize: 17,
               lineHeight: 1.7,
-              color: '#3A3A3A',
+              color: '#5A5A5A',
               maxWidth: 700,
               marginBottom: 48,
             }}
@@ -460,7 +460,7 @@ export default function ServicesPage() {
                 fontFamily: 'Georgia, serif',
                 fontSize: 22,
                 fontWeight: 700,
-                color: '#1A1A1A',
+                color: '#000000',
                 marginBottom: 32,
               }}
             >
@@ -474,13 +474,13 @@ export default function ServicesPage() {
               }}
             >
               {solutions.categories.map((cat) => (
-                <div key={cat.title} style={{ border: '1px solid #D9D6CC', padding: 32 }}>
+                <div key={cat.title} style={{ border: '1px solid #E4E4E4', padding: 32 }}>
                   <h3
                     style={{
                       fontFamily: 'Georgia, serif',
                       fontSize: 18,
                       fontWeight: 700,
-                      color: '#1A1A1A',
+                      color: '#000000',
                       marginBottom: 12,
                     }}
                   >
@@ -491,7 +491,7 @@ export default function ServicesPage() {
                       fontFamily: 'Inter, system-ui, sans-serif',
                       fontSize: 15,
                       lineHeight: 1.6,
-                      color: '#3A3A3A',
+                      color: '#5A5A5A',
                     }}
                   >
                     {cat.description}
@@ -580,7 +580,7 @@ function OutcomeBar({ outcome }: { outcome: string }) {
   return (
     <div
       style={{
-        borderLeft: '4px solid #C5E858',
+        borderLeft: '4px solid #A100FF',
         paddingLeft: 24,
         marginTop: 16,
       }}
@@ -592,7 +592,7 @@ function OutcomeBar({ outcome }: { outcome: string }) {
           fontWeight: 600,
           textTransform: 'uppercase',
           letterSpacing: '0.15em',
-          color: '#8A8A8A',
+          color: '#AAAAAA',
           marginBottom: 6,
         }}
       >
@@ -603,7 +603,7 @@ function OutcomeBar({ outcome }: { outcome: string }) {
           fontFamily: 'Georgia, serif',
           fontStyle: 'italic',
           fontSize: 17,
-          color: '#1A1A1A',
+          color: '#000000',
           lineHeight: 1.6,
         }}
       >

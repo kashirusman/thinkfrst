@@ -12,7 +12,7 @@ export default function FounderCard({ initials, name, role, bio, image }: Founde
   return (
     <div
       style={{
-        border: '1px solid #D9D6CC',
+        border: '1px solid #E4E4E4',
         padding: '40px',
         display: 'flex',
         flexDirection: 'column',
@@ -28,7 +28,7 @@ export default function FounderCard({ initials, name, role, bio, image }: Founde
               borderRadius: '50%',
               overflow: 'hidden',
               flexShrink: 0,
-              border: '2px solid #C5E858',
+              border: '2px solid #A100FF',
             }}
           >
             <Image
@@ -45,7 +45,7 @@ export default function FounderCard({ initials, name, role, bio, image }: Founde
               width: 64,
               height: 64,
               borderRadius: '50%',
-              backgroundColor: '#C5E858',
+              backgroundColor: '#A100FF',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

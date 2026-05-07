@@ -77,7 +77,7 @@ export default function ContactPage() {
               backgroundColor: '#000000',
               padding: '48px 40px',
               marginBottom: 40,
-              borderTop: '3px solid #22C55E',
+              borderTop: '3px solid #A100FF',
             }}>
               {/* WhatsApp */}
               <div style={{ marginBottom: 36 }}>
@@ -90,7 +90,7 @@ export default function ContactPage() {
                     fontFamily: 'Georgia, "Times New Roman", serif',
                     fontSize: 'clamp(24px, 3vw, 36px)',
                     fontWeight: 700,
-                    color: '#22C55E',
+                    color: '#A100FF',
                     textDecoration: 'none',
                     display: 'block',
                     lineHeight: 1.1,

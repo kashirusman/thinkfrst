@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'The internal engineering lab at FRST. We build what we deliver.',
 }
 
-const ACCENT_GREEN = '#22C55E'
+const ACCENT_PURPLE = '#A100FF'
 
 const EYEBROW: React.CSSProperties = {
   fontFamily: 'Inter, system-ui, sans-serif',
@@ -111,7 +111,7 @@ export default function LabPage() {
               fontStyle: 'italic',
               fontWeight: 400,
               lineHeight: 1.4,
-              color: ACCENT_GREEN,
+              color: ACCENT_PURPLE,
               maxWidth: 520,
             }}
           >
@@ -205,8 +205,8 @@ export default function LabPage() {
                       fontWeight: 600,
                       textTransform: 'uppercase',
                       letterSpacing: '0.18em',
-                      color: ACCENT_GREEN,
-                      border: `1px solid ${ACCENT_GREEN}`,
+                      color: ACCENT_PURPLE,
+                      border: `1px solid ${ACCENT_PURPLE}`,
                       padding: '3px 8px',
                     }}>
                       {agent.status}
@@ -350,7 +350,7 @@ export default function LabPage() {
               fontStyle: 'italic',
               fontSize: 'clamp(20px, 2.5vw, 32px)',
               fontWeight: 400,
-              color: '#22C55E',
+              color: '#A100FF',
               lineHeight: 1.2,
               letterSpacing: '-0.02em',
               marginBottom: 24,

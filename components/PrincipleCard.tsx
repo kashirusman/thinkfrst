@@ -8,7 +8,7 @@ export default function PrincipleCard({ number, headline, body }: PrincipleCardP
   return (
     <div
       style={{
-        borderTop: '4px solid #C5E858',
+        borderTop: '4px solid #A100FF',
         paddingTop: 24,
         display: 'flex',
         flexDirection: 'column',

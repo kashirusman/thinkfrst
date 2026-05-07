@@ -74,7 +74,7 @@ export default function CaseStudyCard({
                   fontFamily: 'Inter, system-ui, sans-serif',
                   fontSize: 9, fontWeight: 600,
                   textTransform: 'uppercase', letterSpacing: '0.18em',
-                  color: '#22C55E',
+                  color: '#A100FF',
                 }}>
                   Coming soon
                 </span>

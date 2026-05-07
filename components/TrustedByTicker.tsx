@@ -6,7 +6,7 @@ export default function TrustedByTicker() {
   return (
     <div
       className="marquee-outer"
-      style={{ borderTop: '1px solid #D9D6CC', paddingTop: 32 }}
+      style={{ borderTop: '1px solid #E4E4E4', paddingTop: 32 }}
     >
       <div className="marquee-track">
         {[0, 1, 2].map((i) => (

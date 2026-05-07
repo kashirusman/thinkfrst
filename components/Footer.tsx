@@ -5,7 +5,7 @@ import { FOOTER } from '@/lib/content'
 
 export default function Footer() {
   return (
-    <footer style={{ backgroundColor: '#0E2A47', borderTop: '2px solid #22C55E' }}>
+    <footer style={{ backgroundColor: '#0E2A47', borderTop: '2px solid #A100FF' }}>
       <div style={{ maxWidth: 1280, margin: '0 auto', padding: '80px 24px 0' }}>
 
         {/* Three columns */}
@@ -19,7 +19,7 @@ export default function Footer() {
               fontFamily: 'Georgia, "Times New Roman", serif',
               fontWeight: 700,
               fontSize: 32,
-              color: '#22C55E',
+              color: '#A100FF',
               marginBottom: 14,
               letterSpacing: '-0.02em',
             }}>
@@ -61,7 +61,7 @@ export default function Footer() {
                     textDecoration: 'none',
                     transition: 'color 200ms ease',
                   }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = '#22C55E')}
+                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = '#A100FF')}
                   onMouseLeave={(e) => ((e.target as HTMLElement).style.color = '#C8D5E0')}
                 >
                   {link.label}
@@ -91,12 +91,12 @@ export default function Footer() {
                 style={{
                   fontFamily: 'Inter, system-ui, sans-serif',
                   fontSize: 14,
-                  color: '#22C55E',
+                  color: '#A100FF',
                   textDecoration: 'none',
                   transition: 'color 200ms ease',
                 }}
               >
-                WhatsApp: +92 300 555 0835
+                WhatsApp: +92 300 463 1781
               </a>
               <a
                 href={FOOTER.email}

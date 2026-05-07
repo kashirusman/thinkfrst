@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: 'We work with institutions to decide where AI takes the organisation, before they spend on tools.',
 }
 
-const ACCENT_GREEN = '#22C55E'
+const ACCENT_PURPLE = '#A100FF'
 
 // Shared typography tokens
 const EYEBROW: React.CSSProperties = {
@@ -75,7 +75,7 @@ export default function HomePage() {
               fontStyle: 'italic',
               fontWeight: 400,
               lineHeight: 1.3,
-              color: ACCENT_GREEN,
+              color: ACCENT_PURPLE,
               maxWidth: 600,
               marginBottom: 28,
             }}
@@ -283,7 +283,7 @@ export default function HomePage() {
                   <p style={{
                     fontFamily: 'Inter, system-ui, sans-serif',
                     fontSize: 11, fontWeight: 600,
-                    color: '#22C55E', letterSpacing: '0.18em',
+                    color: '#A100FF', letterSpacing: '0.18em',
                     textTransform: 'uppercase',
                   }}>
                     LIVE
@@ -410,7 +410,7 @@ export default function HomePage() {
                 fontFamily: 'Inter, system-ui, sans-serif',
                 fontSize: 14,
                 fontWeight: 600,
-                color: ACCENT_GREEN,
+                color: ACCENT_PURPLE,
                 textDecoration: 'none',
                 letterSpacing: '0.01em',
               }}

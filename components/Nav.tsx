@@ -33,14 +33,14 @@ export default function Nav() {
           style={{ maxWidth: 1280, margin: '0 auto', padding: '0 24px' }}
           className="flex items-center justify-between h-16 md:h-18"
         >
-          {/* Wordmark — always accent green */}
+          {/* Wordmark — always accent purple */}
           <Link
             href="/"
             style={{
               fontFamily: 'Georgia, "Times New Roman", serif',
               fontWeight: 700,
               fontSize: 24,
-              color: '#22C55E',
+              color: '#A100FF',
               letterSpacing: '-0.02em',
               textDecoration: 'none',
             }}
@@ -70,7 +70,7 @@ export default function Nav() {
                     alignItems: 'center',
                     gap: 5,
                     paddingBottom: active ? 2 : 0,
-                    borderBottom: active ? '2px solid #22C55E' : '2px solid transparent',
+                    borderBottom: active ? '2px solid #A100FF' : '2px solid transparent',
                   }}
                 >
                   {link.label}
@@ -80,7 +80,7 @@ export default function Nav() {
                       width: 5,
                       height: 5,
                       borderRadius: '50%',
-                      backgroundColor: '#22C55E',
+                      backgroundColor: '#A100FF',
                       flexShrink: 0,
                       marginBottom: 6,
                     }} />
@@ -150,7 +150,7 @@ export default function Nav() {
                   fontFamily: 'Georgia, "Times New Roman", serif',
                   fontSize: 32,
                   fontWeight: 700,
-                  color: active ? '#22C55E' : '#000000',
+                  color: active ? '#A100FF' : '#000000',
                   textDecoration: 'none',
                   padding: '12px 0',
                   borderBottom: '1px solid #F0F0F0',
@@ -164,7 +164,7 @@ export default function Nav() {
                 {link.accent && (
                   <span style={{
                     display: 'inline-block', width: 7, height: 7,
-                    borderRadius: '50%', backgroundColor: '#22C55E',
+                    borderRadius: '50%', backgroundColor: '#A100FF',
                     flexShrink: 0, marginBottom: 4,
                   }} />
                 )}

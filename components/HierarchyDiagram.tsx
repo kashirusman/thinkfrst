@@ -2,7 +2,7 @@ export default function HierarchyDiagram() {
   return (
     <div
       style={{
-        border: '1px solid #D9D6CC',
+        border: '1px solid #E4E4E4',
         padding: '40px 32px',
         maxWidth: 480,
       }}
@@ -27,7 +27,7 @@ export default function HierarchyDiagram() {
 
       {/* Connector */}
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 0 }}>
-        <div style={{ width: 1, height: 24, backgroundColor: '#D9D6CC' }} />
+        <div style={{ width: 1, height: 24, backgroundColor: '#E4E4E4' }} />
       </div>
 
       {/* Jane */}
@@ -35,7 +35,7 @@ export default function HierarchyDiagram() {
         <div
           style={{
             backgroundColor: '#081A2E',
-            border: '2px solid #C5E858',
+            border: '2px solid #A100FF',
             padding: '16px 40px',
             fontFamily: 'Georgia, serif',
             fontSize: 18,
@@ -69,11 +69,11 @@ export default function HierarchyDiagram() {
         viewBox="0 0 400 40"
         style={{ display: 'block', overflow: 'visible' }}
       >
-        <line x1="200" y1="0" x2="200" y2="20" stroke="#D9D6CC" strokeWidth="1" />
-        <line x1="80" y1="20" x2="320" y2="20" stroke="#D9D6CC" strokeWidth="1" />
-        <line x1="80" y1="20" x2="80" y2="40" stroke="#D9D6CC" strokeWidth="1" />
-        <line x1="200" y1="20" x2="200" y2="40" stroke="#D9D6CC" strokeWidth="1" />
-        <line x1="320" y1="20" x2="320" y2="40" stroke="#D9D6CC" strokeWidth="1" />
+        <line x1="200" y1="0" x2="200" y2="20" stroke="#E4E4E4" strokeWidth="1" />
+        <line x1="80" y1="20" x2="320" y2="20" stroke="#E4E4E4" strokeWidth="1" />
+        <line x1="80" y1="20" x2="80" y2="40" stroke="#E4E4E4" strokeWidth="1" />
+        <line x1="200" y1="20" x2="200" y2="40" stroke="#E4E4E4" strokeWidth="1" />
+        <line x1="320" y1="20" x2="320" y2="40" stroke="#E4E4E4" strokeWidth="1" />
       </svg>
 
       {/* Sarah row */}
@@ -88,7 +88,7 @@ export default function HierarchyDiagram() {
           <div
             key={label}
             style={{
-              border: '1px solid #D9D6CC',
+              border: '1px solid #E4E4E4',
               backgroundColor: '#F5F1E8',
               padding: '10px 8px',
               fontFamily: 'Inter, system-ui, sans-serif',
