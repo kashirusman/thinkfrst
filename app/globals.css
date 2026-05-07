@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #000000;
+  --color-navy-alt: #0E2A47;
+  --color-cream: #FFFFFF;
+  --color-cream-dark: #F2F2F2;
+  --color-accent: #A100FF;
+  --color-accent-green: #22C55E;
+  --color-accent-dark: #8FB31A;
+  --color-text: #000000;
+  --color-text-body: #333333;
+  --color-text-muted: #5A5A5A;
+  --color-text-faint: #888888;
+  --color-border: #E0E0E0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+  font-feature-settings: "ss01" 1, "ss02" 1, "kern" 1;
+}
+
+a {
+  transition: color 200ms ease;
+}
+
+/* Focus states — WCAG AA visible keyboard navigation */
+:focus-visible {
+  outline: 2px solid #22C55E;
+  outline-offset: 3px;
+}
+
