@@ -70,7 +70,7 @@ export default function HeroBand({
               fontStyle: subheadItalic ? 'italic' : 'normal',
               fontSize: 'clamp(16px, 1.8vw, 20px)',
               lineHeight: 1.5,
-              color: subheadItalic ? '#A100FF' : 'rgba(255,255,255,0.45)',
+              color: subheadItalic ? 'rgba(255,255,255,0.65)' : 'rgba(255,255,255,0.45)',
               maxWidth: '60ch',
             }}
           >

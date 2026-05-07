@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import AnimatedEntry from '@/components/AnimatedEntry'
 import { ABOUT } from '@/lib/content'
 
@@ -115,23 +116,19 @@ export default function AboutPage() {
                   height: '100%',
                 }}>
                   <div style={{
-                    width: 48,
-                    height: 48,
-                    backgroundColor: '#000000',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
+                    width: 120,
+                    height: 120,
                     marginBottom: 28,
+                    overflow: 'hidden',
+                    position: 'relative',
                   }}>
-                    <span style={{
-                      fontFamily: 'Inter, system-ui, sans-serif',
-                      fontSize: 12,
-                      fontWeight: 800,
-                      color: '#FFFFFF',
-                      letterSpacing: '0.05em',
-                    }}>
-                      {f.initials}
-                    </span>
+                    <Image
+                      src={f.image}
+                      alt={f.name}
+                      width={120}
+                      height={120}
+                      style={{ objectFit: 'cover', width: '100%', height: '100%' }}
+                    />
                   </div>
 
                   <p style={{

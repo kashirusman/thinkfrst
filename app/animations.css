@@ -103,8 +103,8 @@
   transition: border-color 200ms ease, box-shadow 200ms ease;
 }
 .service-card:hover {
-  border-color: #000000 !important;
-  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.06);
+  border-color: #A100FF !important;
+  box-shadow: 0 8px 40px rgba(161, 0, 255, 0.06);
 }
 
 .service-icon {

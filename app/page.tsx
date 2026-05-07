@@ -75,7 +75,7 @@ export default function HomePage() {
               fontStyle: 'italic',
               fontWeight: 400,
               lineHeight: 1.3,
-              color: ACCENT_PURPLE,
+              color: 'rgba(255,255,255,0.65)',
               maxWidth: 600,
               marginBottom: 28,
             }}
